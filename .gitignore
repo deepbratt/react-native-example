@@ -54,3 +54,4 @@ buck-out/
 
 # JEST
 .jest/
+config.bat
